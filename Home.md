@@ -8,3 +8,4 @@ Welcome to the FreeXanta wiki!
 
 ## bluetooth api관련
  - https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API
+ - 구글의 예제 https://googlechrome.github.io/samples/web-bluetooth/
